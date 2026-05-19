@@ -1,0 +1,60 @@
+date,title,review,cleaned_review,rating,sentiment,sentiment_label,token_count,platform,location,version,verified_purchase,helpful_votes,review_length,username
+2024-05-05,Review title 6,"Waste of time, does not meet expectations.",waste time not meet expectation,2,Negative,0,5,App Store,Nepal,3.5.6,No,156,7,user6
+,Review title 9,"Excellent app, very easy to use and extremely helpful.",excellent app easy use extremely helpful,4,Positive,2,6,Amazon,Germany,5.0.3,No,87,9,user9
+,Review title 10,"Great experience, smooth performance and useful features.",great experience smooth performance useful feature,5,Positive,2,6,Flipkart,Nepal,3.5.6,Yes,27,7,user10
+,Review title 11,Works fine but there is room for improvement.,work fine room improvement,3,Neutral,1,4,Flipkart,France,1.2.3,No,190,8,user11
+,Review title 26,The app is okay and does its job reasonably well.,app okay job reasonably well,3,Neutral,1,5,Website,UK,1.2.3,Yes,88,10,user26
+,Review title 32,"Very disappointing experience, the app crashes often.",disappointing experience app crash often,2,Negative,0,5,App Store,Germany,2.1.4,No,199,7,user32
+,Review title 40,"Excellent app, very easy to use and extremely helpful.",excellent app easy use extremely helpful,4,Positive,2,6,Google Play,USA,1.2.3,Yes,153,9,user40
+,Review title 54,"Very disappointing experience, the app crashes often.",disappointing experience app crash often,1,Negative,0,5,Website,Nepal,3.5.6,Yes,51,7,user54
+,Review title 58,"Waste of time, does not meet expectations.",waste time not meet expectation,2,Negative,0,5,Google Play,Kenya,5.0.3,Yes,181,7,user58
+,Review title 78,Very reliable and worth using regularly.,reliable worth using regularly,5,Positive,2,4,Google Play,Qatar,4.2.1,No,79,6,user78
+,Review title 84,"Waste of time, does not meet expectations.",waste time not meet expectation,1,Negative,0,5,Google Play,USA,5.0.3,Yes,106,7,user84
+,Review title 91,"Waste of time, does not meet expectations.",waste time not meet expectation,2,Negative,0,5,Amazon,Poland,1.2.3,No,26,7,user91
+,Review title 99,"Not bad, but updates are needed for better performance.",not bad update needed better performance,3,Neutral,1,6,Flipkart,France,5.0.3,No,147,9,user99
+2025-02-04,Review title 100,"Excellent app, very easy to use and extremely helpful.",excellent app easy use extremely helpful,5,Positive,2,6,Website,India,4.2.1,Yes,111,9,user100
+,Review title 107,"Terrible experience, needs major improvements.",terrible experience need major improvement,2,Negative,0,5,Google Play,India,3.5.6,Yes,77,5,user107
+2024-07-02,Review title 113,"Very disappointing experience, the app crashes often.",disappointing experience app crash often,2,Negative,0,5,Amazon,USA,5.0.3,No,136,7,user113
+,Review title 116,"Average experience, some features could be improved.",average experience feature could improved,3,Neutral,1,5,Flipkart,Kenya,5.0.3,Yes,106,7,user116
+,Review title 124,"Not bad, but updates are needed for better performance.",not bad update needed better performance,3,Neutral,1,6,Google Play,Nepal,4.2.1,Yes,178,9,user124
+,Review title 133,Very reliable and worth using regularly.,reliable worth using regularly,4,Positive,2,4,App Store,Nepal,1.2.3,Yes,103,6,user133
+,Review title 143,Poor performance and not user-friendly.,poor performance not user friendly,1,Negative,0,5,Google Play,Nepal,2.1.4,No,8,5,user143
+2024-01-03,Review title 158,Poor performance and not user-friendly.,poor performance not user friendly,1,Negative,0,5,Google Play,Italy,1.2.3,No,87,5,user158
+,Review title 167,"Average experience, some features could be improved.",average experience feature could improved,3,Neutral,1,5,Flipkart,Kenya,5.0.3,Yes,163,7,user167
+,Review title 177,"Not satisfied, many bugs and issues.",not satisfied many bug issue,2,Negative,0,5,Google Play,UK,4.2.1,No,31,6,user177
+,Review title 189,"Great experience, smooth performance and useful features.",great experience smooth performance useful feature,4,Positive,2,6,Flipkart,India,4.2.1,Yes,173,7,user189
+,Review title 210,"Very disappointing experience, the app crashes often.",disappointing experience app crash often,2,Negative,0,5,App Store,India,2.1.4,No,34,7,user210
+,Review title 211,"Terrible experience, needs major improvements.",terrible experience need major improvement,1,Negative,0,5,Flipkart,UK,1.2.3,Yes,132,5,user211
+,Review title 220,"Highly satisfied, the app works exactly as expected.",highly satisfied app work exactly expected,4,Positive,2,6,Flipkart,Germany,2.1.4,Yes,163,8,user220
+,Review title 226,"Terrible experience, needs major improvements.",terrible experience need major improvement,2,Negative,0,5,Google Play,USA,5.0.3,No,150,5,user226
+,Review title 250,"Highly satisfied, the app works exactly as expected.",highly satisfied app work exactly expected,4,Positive,2,6,Website,India,4.2.1,No,18,8,user250
+2024-08-02,Review title 253,The app is okay and does its job reasonably well.,app okay job reasonably well,3,Neutral,1,5,Amazon,Kenya,4.2.1,No,108,10,user253
+,Review title 255,"Average experience, some features could be improved.",average experience feature could improved,3,Neutral,1,5,App Store,Poland,4.2.1,Yes,20,7,user255
+,Review title 256,"Waste of time, does not meet expectations.",waste time not meet expectation,1,Negative,0,5,Google Play,Poland,1.2.3,Yes,53,7,user256
+,Review title 300,Amazing quality and user-friendly interface.,amazing quality user friendly interface,5,Positive,2,5,Amazon,Italy,1.2.3,Yes,2,5,user300
+,Review title 306,"Terrible experience, needs major improvements.",terrible experience need major improvement,2,Negative,0,5,Google Play,Qatar,3.5.6,No,171,5,user306
+2024-03-02,Review title 313,Very reliable and worth using regularly.,reliable worth using regularly,4,Positive,2,4,Flipkart,Poland,3.5.6,No,164,6,user313
+2025-01-08,Review title 319,"Highly satisfied, the app works exactly as expected.",highly satisfied app work exactly expected,5,Positive,2,6,Flipkart,Germany,1.2.3,No,117,8,user319
+2024-03-02,Review title 329,"Great experience, smooth performance and useful features.",great experience smooth performance useful feature,5,Positive,2,6,Amazon,Italy,4.2.1,No,128,7,user329
+,Review title 330,"Waste of time, does not meet expectations.",waste time not meet expectation,2,Negative,0,5,Google Play,Italy,3.5.6,No,117,7,user330
+,Review title 331,"Great experience, smooth performance and useful features.",great experience smooth performance useful feature,5,Positive,2,6,Google Play,Kenya,4.2.1,No,101,7,user331
+2024-02-03,Review title 333,Poor performance and not user-friendly.,poor performance not user friendly,2,Negative,0,5,Flipkart,Germany,3.5.6,No,118,5,user333
+,Review title 345,"Very disappointing experience, the app crashes often.",disappointing experience app crash often,1,Negative,0,5,App Store,Kenya,5.0.3,No,0,7,user345
+,Review title 373,"Great experience, smooth performance and useful features.",great experience smooth performance useful feature,5,Positive,2,6,Website,UK,4.2.1,Yes,155,7,user373
+,Review title 376,"Highly satisfied, the app works exactly as expected.",highly satisfied app work exactly expected,5,Positive,2,6,App Store,Germany,3.5.6,No,110,8,user376
+,Review title 377,"Not satisfied, many bugs and issues.",not satisfied many bug issue,2,Negative,0,5,Website,USA,3.5.6,No,141,6,user377
+,Review title 378,Amazing quality and user-friendly interface.,amazing quality user friendly interface,5,Positive,2,5,Amazon,India,4.2.1,Yes,128,5,user378
+,Review title 382,Amazing quality and user-friendly interface.,amazing quality user friendly interface,4,Positive,2,5,Flipkart,Poland,4.2.1,Yes,9,5,user382
+,Review title 416,"Not satisfied, many bugs and issues.",not satisfied many bug issue,1,Negative,0,5,Google Play,USA,1.2.3,Yes,180,6,user416
+2024-07-06,Review title 426,"Waste of time, does not meet expectations.",waste time not meet expectation,2,Negative,0,5,Flipkart,Poland,4.2.1,Yes,60,7,user426
+,Review title 427,"Waste of time, does not meet expectations.",waste time not meet expectation,2,Negative,0,5,Amazon,France,4.2.1,Yes,183,7,user427
+,Review title 439,"Not bad, but updates are needed for better performance.",not bad update needed better performance,3,Neutral,1,6,App Store,India,3.5.6,No,42,9,user439
+2025-04-06,Review title 444,"Not bad, but updates are needed for better performance.",not bad update needed better performance,3,Neutral,1,6,Amazon,France,1.2.3,Yes,65,9,user444
+,Review title 449,"Not satisfied, many bugs and issues.",not satisfied many bug issue,2,Negative,0,5,Flipkart,Italy,4.2.1,No,120,6,user449
+,Review title 467,Amazing quality and user-friendly interface.,amazing quality user friendly interface,4,Positive,2,5,Website,Germany,4.2.1,Yes,108,5,user467
+,Review title 468,"Highly satisfied, the app works exactly as expected.",highly satisfied app work exactly expected,4,Positive,2,6,Amazon,Nepal,1.2.3,Yes,1,8,user468
+2024-03-03,Review title 470,"Terrible experience, needs major improvements.",terrible experience need major improvement,1,Negative,0,5,Google Play,India,1.2.3,Yes,106,5,user470
+2025-02-05,Review title 472,"Terrible experience, needs major improvements.",terrible experience need major improvement,2,Negative,0,5,App Store,India,4.2.1,No,10,5,user472
+,Review title 473,"Average experience, some features could be improved.",average experience feature could improved,3,Neutral,1,5,Amazon,India,5.0.3,Yes,106,7,user473
+2025-03-06,Review title 482,"Waste of time, does not meet expectations.",waste time not meet expectation,1,Negative,0,5,Flipkart,Germany,4.2.1,Yes,144,7,user482
+2024-04-04,Review title 491,"Terrible experience, needs major improvements.",terrible experience need major improvement,1,Negative,0,5,Flipkart,Qatar,4.2.1,Yes,12,5,user491
