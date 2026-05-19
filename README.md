@@ -53,6 +53,6 @@ ai-echo-sentiment/
 - Newer ChatGPT versions consistently receive higher average ratings
 
 ---
-> Built as part of an NLP & Machine Learning project to demonstrate end-to-end sentiment analysis — from raw data preprocessing to live web deployment.
+
 
 > Built as part of an NLP & Machine Learning project to demonstrate end-to-end sentiment analysis — from raw data preprocessing to live web deployment.
